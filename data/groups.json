@@ -1,5 +1,24 @@
 [
   {
+    "id": "cybersecurity-grc-soc2-iso-27001-hub-discord-17",
+    "title": "Kubernetes Community Discord",
+    "platform": "Discord",
+    "category": "Container Orchestration",
+    "memberCount": "52,000+ members",
+    "description": "Dedicated server for cloud-native infrastructure engineers building, deploying, and scaling on Kubernetes.",
+    "joinUrl": "https://discuss.kubernetes.io",
+    "tags": [
+      "kubernetes",
+      "discord",
+      "cloud-native",
+      "devops"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "cybersecurity-grc-soc2-iso-27001-hub-discord-16",
     "title": "DevOps Global Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -703,24 +722,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "cybersecurity-grc-soc2-iso-27001-hub-discord-17",
-    "title": "Kubernetes Community Discord",
-    "platform": "Discord",
-    "category": "Container Orchestration",
-    "memberCount": "52,000+ members",
-    "description": "Dedicated server for cloud-native infrastructure engineers building, deploying, and scaling on Kubernetes.",
-    "joinUrl": "https://discuss.kubernetes.io",
-    "tags": [
-      "kubernetes",
-      "discord",
-      "cloud-native",
-      "devops"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "cybersecurity-grc-soc2-iso-27001-hub-telegram-18",
     "title": "DevOps & SRE News Channel",
     "platform": "Telegram",
@@ -751,24 +752,6 @@
       "telegram",
       "cncf",
       "k8s"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "cybersecurity-grc-soc2-iso-27001-hub-github-20",
-    "title": "Kubernetes GitHub Discussions",
-    "platform": "GitHub",
-    "category": "Container Orchestration",
-    "memberCount": "140,000+ contributors",
-    "description": "Official GitHub discussions, SIG updates, and architecture debates for Kubernetes core and ecosystems.",
-    "joinUrl": "https://discuss.kubernetes.io",
-    "tags": [
-      "kubernetes",
-      "github",
-      "sig",
-      "orchestration"
     ],
     "verified": true,
     "featured": false,
